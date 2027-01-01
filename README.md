@@ -58,37 +58,12 @@
 ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white)
 
 ---
- 
-## GitHub Stats
- 
-<div align="left">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=Rawan-Sotohy&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=Rawan-Sotohy&show_icons=true&theme=graywhite&hide_border=true" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Rawan-Sotohy&show_icons=true&theme=graywhite&hide_border=true" alt="GitHub Stats" />
-</picture>
-</div>
     
 ## Languages Stats & Streak
-<div align="left">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Rawan-Sotohy&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Rawan-Sotohy&layout=compact&theme=graywhite&hide_border=true" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Rawan-Sotohy&layout=compact&theme=graywhite&hide_border=true" alt="Top Languages" height="170" />
-</picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Rawan-Sotohy&theme=dark&hide_border=true&background=0D1117" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Rawan-Sotohy&theme=default&hide_border=true" />
   <img src="https://streak-stats.demolab.com/?user=Rawan-Sotohy&theme=default&hide_border=true" alt="GitHub Streak" height="170" />
 </picture>
-
----
-
-## Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Rawan-Sotohy/Rawan-Sotohy/output/github-contribution-grid-snake.svg?v=1" alt="Contribution Snake" />
-</p>
 
 ---
